@@ -1,0 +1,80 @@
+[
+  {
+    "file": "wheat_blocker_mobilenetv2_float16.tflite",
+    "sha256": "b0107eb5249994dc9ea01d3471805021c0a48bf894416586759bd0a6f4d98af6",
+    "inputs": [
+      {
+        "name": "serving_default_image:0",
+        "shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "type": 0
+      }
+    ],
+    "outputs": [
+      {
+        "name": "StatefulPartitionedCall_1:0",
+        "shape": [
+          1,
+          1
+        ],
+        "type": 0
+      }
+    ],
+    "architecture": "MobileNetV2",
+    "operator_count": 175,
+    "scalar_constants": [
+      {
+        "name": "arith.constant1",
+        "value": -1.0
+      },
+      {
+        "name": "arith.constant2",
+        "value": 2.0
+      },
+      {
+        "name": "arith.constant73",
+        "value": -0.03790283203125
+      }
+    ],
+    "final_operator": 14
+  },
+  {
+    "file": "wheat_disease_float16_VALID.tflite",
+    "sha256": "58e60aa1c692855c395e41ad1a95e6f57c4457e31a71f2df86b239c86e57e6c0",
+    "inputs": [
+      {
+        "name": "serving_default_image:0",
+        "shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "type": 0
+      }
+    ],
+    "outputs": [
+      {
+        "name": "StatefulPartitionedCall_1:0",
+        "shape": [
+          1,
+          5
+        ],
+        "type": 0
+      }
+    ],
+    "architecture": "EfficientNetV2-B0",
+    "operator_count": 526,
+    "scalar_constants": [
+      {
+        "name": "arith.constant",
+        "value": 0.0039215087890625
+      }
+    ],
+    "final_operator": 25
+  }
+]

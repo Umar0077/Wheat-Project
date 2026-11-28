@@ -1,0 +1,106 @@
+[
+  {
+    "file": "BrownRust1018.png",
+    "label": "Brown_Rust",
+    "percentage": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "Cannot isolate one leaf reliably. Place a single leaf against a plain neutral background, with its edges visible."
+  },
+  {
+    "file": "BrownRust1055.png",
+    "label": "Brown_Rust",
+    "percentage": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "The leaf or background fills the frame. Include the whole leaf against a neutral background."
+  },
+  {
+    "file": "Healthy0.png",
+    "label": "Healthy",
+    "percentage": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "The leaf or background fills the frame. Include the whole leaf against a neutral background."
+  },
+  {
+    "file": "Healthy1019.png",
+    "label": "Healthy",
+    "percentage": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "Cannot isolate one leaf reliably. Place a single leaf against a plain neutral background, with its edges visible."
+  },
+  {
+    "file": "Septoria1011.png",
+    "label": "Septoria",
+    "percentage": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "Cannot isolate one leaf reliably. Place a single leaf against a plain neutral background, with its edges visible."
+  },
+  {
+    "file": "Septoria1033.png",
+    "label": "Septoria",
+    "percentage": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "Cannot isolate one leaf reliably. Place a single leaf against a plain neutral background, with its edges visible."
+  },
+  {
+    "file": "WFD_leaf_rust.jpg",
+    "label": "Brown_Rust",
+    "percentage": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "Cannot isolate one leaf reliably. Place a single leaf against a plain neutral background, with its edges visible."
+  },
+  {
+    "file": "WFD_leaf_rust_27.jpg",
+    "label": "Brown_Rust",
+    "percentage": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "The leaf or background fills the frame. Include the whole leaf against a neutral background."
+  },
+  {
+    "file": "WFD_leaf_rust_32.jpg",
+    "label": "Brown_Rust",
+    "percentage": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "Cannot isolate one leaf reliably. Place a single leaf against a plain neutral background, with its edges visible."
+  },
+  {
+    "file": "WFD_leaf_rust_44.jpg",
+    "label": "Brown_Rust",
+    "percentage": 27.823550856726214,
+    "leafPixels": 27430,
+    "infectedPixels": 7632,
+    "warning": null
+  },
+  {
+    "file": "WFD_leaf_rust_46.jpg",
+    "label": "Brown_Rust",
+    "percentage": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "Cannot isolate one leaf reliably. Place a single leaf against a plain neutral background, with its edges visible."
+  },
+  {
+    "file": "YellowRust1003.png",
+    "label": "Yellow_Rust",
+    "percentage": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "The leaf or background fills the frame. Include the whole leaf against a neutral background."
+  },
+  {
+    "file": "YellowRust1010.png",
+    "label": "Yellow_Rust",
+    "percentage": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "The leaf or background fills the frame. Include the whole leaf against a neutral background."
+  }
+]

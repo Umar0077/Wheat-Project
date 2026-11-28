@@ -1,0 +1,132 @@
+[
+  {
+    "file": "BrownRust1018.png",
+    "wheat": 0.9997752904891968,
+    "disease": "Brown_Rust",
+    "confidence": 0.6488708257675171,
+    "severity": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "Cannot isolate one leaf reliably. Place a single leaf against a plain neutral background, with its edges visible."
+  },
+  {
+    "file": "BrownRust1055.png",
+    "wheat": 1.0,
+    "disease": "Brown_Rust",
+    "confidence": 0.8448620438575745,
+    "severity": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "The leaf or background fills the frame. Include the whole leaf against a neutral background."
+  },
+  {
+    "file": "Healthy0.png",
+    "wheat": 0.9995986819267273,
+    "disease": "Healthy",
+    "confidence": 0.9774722456932068,
+    "severity": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "The leaf or background fills the frame. Include the whole leaf against a neutral background."
+  },
+  {
+    "file": "Healthy1019.png",
+    "wheat": 0.999404788017273,
+    "disease": "Healthy",
+    "confidence": 0.9190543293952942,
+    "severity": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "Cannot isolate one leaf reliably. Place a single leaf against a plain neutral background, with its edges visible."
+  },
+  {
+    "file": "Septoria1011.png",
+    "wheat": 0.9999899864196777,
+    "disease": "Septoria",
+    "confidence": 0.7135799527168274,
+    "severity": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "Cannot isolate one leaf reliably. Place a single leaf against a plain neutral background, with its edges visible."
+  },
+  {
+    "file": "Septoria1033.png",
+    "wheat": 0.9999988675117493,
+    "disease": "Septoria",
+    "confidence": 0.9374209642410278,
+    "severity": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "Cannot isolate one leaf reliably. Place a single leaf against a plain neutral background, with its edges visible."
+  },
+  {
+    "file": "WFD_leaf_rust.jpg",
+    "wheat": 0.008922041393816471,
+    "disease": null,
+    "confidence": null,
+    "severity": null,
+    "leafPixels": null,
+    "infectedPixels": null,
+    "warning": null
+  },
+  {
+    "file": "WFD_leaf_rust_27.jpg",
+    "wheat": 0.9999858140945435,
+    "disease": "Brown_Rust",
+    "confidence": 0.8748908042907715,
+    "severity": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "The leaf or background fills the frame. Include the whole leaf against a neutral background."
+  },
+  {
+    "file": "WFD_leaf_rust_32.jpg",
+    "wheat": 0.9980259537696838,
+    "disease": "Brown_Rust",
+    "confidence": 0.9913875460624695,
+    "severity": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "Cannot isolate one leaf reliably. Place a single leaf against a plain neutral background, with its edges visible."
+  },
+  {
+    "file": "WFD_leaf_rust_44.jpg",
+    "wheat": 0.9500163793563843,
+    "disease": "Brown_Rust",
+    "confidence": 0.8605204224586487,
+    "severity": 27.823550856726214,
+    "leafPixels": 27430,
+    "infectedPixels": 7632,
+    "warning": null
+  },
+  {
+    "file": "WFD_leaf_rust_46.jpg",
+    "wheat": 0.9990022778511047,
+    "disease": "Brown_Rust",
+    "confidence": 0.796667218208313,
+    "severity": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "Cannot isolate one leaf reliably. Place a single leaf against a plain neutral background, with its edges visible."
+  },
+  {
+    "file": "YellowRust1003.png",
+    "wheat": 0.9999983310699463,
+    "disease": "Yellow_Rust",
+    "confidence": 0.6904726028442383,
+    "severity": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "The leaf or background fills the frame. Include the whole leaf against a neutral background."
+  },
+  {
+    "file": "YellowRust1010.png",
+    "wheat": 0.9999991059303284,
+    "disease": "Healthy",
+    "confidence": 0.7661565542221069,
+    "severity": null,
+    "leafPixels": 0,
+    "infectedPixels": 0,
+    "warning": "The leaf or background fills the frame. Include the whole leaf against a neutral background."
+  }
+]
